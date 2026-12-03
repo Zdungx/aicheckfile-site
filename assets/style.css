@@ -259,7 +259,7 @@ h3 {
   position: sticky;
   top: 12px;
   z-index: 1000;
-  width: min(1200px, calc(100% - 24px));
+  width: min(1240px, calc(100% - 24px));
   margin: 12px auto 0;
   transition: all .2s ease;
 }
@@ -267,8 +267,8 @@ h3 {
 .bar, .ac-bar {
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 12px 20px 12px 24px;
+  gap: 12px;
+  padding: 11px 16px 11px 18px;
   border-radius: 34px;
   color: #fff;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.05) 46%, rgba(255, 255, 255, 0.14)), rgba(36, 28, 24, 0.68);
@@ -301,19 +301,20 @@ h3 {
 .menu, .ac-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
   margin-left: auto;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 
 .menu a, .ac-nav>a, .ac-dd>a {
   position: relative;
   color: #f1e9db !important;
   text-decoration: none !important;
-  padding: 8px 12px;
+  padding: 8px 9px;
   border-radius: 10px;
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 500;
+  white-space: nowrap;
   text-shadow: 0 0 10px rgba(255, 255, 255, 0.35), 0 1px 2px rgba(0, 0, 0, 0.4);
   transition: all .18s ease;
 }
@@ -461,7 +462,14 @@ h3 {
 .mn-t { display: none; }
 
 /* Responsive Header */
-@media (max-width: 980px) {
+@media (max-width: 1180px) {
+  .bar, .ac-bar { gap: 8px; padding: 10px 14px; }
+  .menu, .ac-nav { gap: 1px; }
+  .menu a, .ac-nav>a, .ac-dd>a { padding: 7px 7px; font-size: 13.5px; }
+  .ac-cta { padding: 8px 13px; font-size: 13.5px; }
+  .brand, .ac-brand { font-size: 16px; gap: 8px; }
+}
+@media (max-width: 1080px) {
   .ac-burger, .mn-b { display: flex; order: 3; margin-left: 0; }
   .ac-cta { order: 2; margin-left: auto; padding: 8px 14px; font-size: 14px; }
   .ac-brand, .brand { order: 1; }
@@ -991,6 +999,351 @@ article li, .post-content li { font-size: 17px; line-height: 1.7; color: #f1e9db
 .foot-links, .ac-foot__links { margin: 10px 0; }
 .foot-links a, .ac-foot__links a { margin-right: 18px; display: inline-block; font-weight: 500; padding: 4px 0; }
 .small { font-size: 13px; color: var(--mut-dim); margin-top: 14px; }
+
+/* ==========================================================================
+   CÔNG CỤ KIỂM FILE DXF TRÊN TRÌNH DUYỆT (.dxf-*)
+   ========================================================================== */
+
+.dxf-tool { margin: 20px 0 36px; }
+
+.dxf-dropzone {
+  position: relative;
+  border: 2px dashed rgba(142, 234, 255, 0.55);
+  border-radius: var(--radius);
+  padding: 36px 24px;
+  text-align: center;
+  cursor: pointer;
+  background: linear-gradient(160deg, rgba(38, 30, 25, 0.8), rgba(20, 16, 13, 0.9));
+  box-shadow: 0 0 20px rgba(var(--ac-cy), 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease, background .2s ease;
+}
+
+.dxf-dropzone:hover, .dxf-dropzone:focus-visible, .dxf-dropzone.is-drag {
+  outline: none;
+  border-color: #ffd082;
+  background: linear-gradient(160deg, rgba(48, 38, 30, 0.88), rgba(24, 20, 16, 0.94));
+  box-shadow: 0 0 28px rgba(var(--ac-cy), 0.42), 0 0 46px rgba(var(--ac-au), 0.25);
+  transform: translateY(-2px);
+}
+
+.dxf-dropzone__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(142, 234, 255, 0.12);
+  border: 1.5px solid rgba(142, 234, 255, 0.5);
+  box-shadow: 0 0 16px rgba(var(--ac-cy), 0.35);
+}
+
+.dxf-dropzone__icon svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: #8eeaff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dxf-dropzone__title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.dxf-dropzone__sub {
+  margin: 0 auto 18px;
+  max-width: 640px;
+  font-size: 15px;
+  color: var(--mut);
+}
+
+.dxf-dropzone__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dxf-dropzone__actions .btn { margin: 0; }
+
+.dxf-privacy {
+  margin: 16px 0 0;
+  font-size: 13.5px;
+  color: #a8f1ff;
+}
+
+.dxf-status {
+  margin: 14px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #a8f1ff;
+  min-height: 1.4em;
+}
+.dxf-status.is-err { color: #f87171; }
+
+.dxf-batch { margin: 22px 0; }
+.dxf-batch h2 { margin-top: 0.6em; font-size: 22px; }
+.dxf-batch tr.is-active td { background: rgba(142, 234, 255, 0.1); }
+.dxf-file-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #8eeaff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dxf-file-link:hover { color: #fff; }
+.dxf-ok-txt { color: #34d399; font-weight: 600; }
+.dxf-warn-txt { color: #fbbf24; font-weight: 700; }
+.dxf-err-txt { color: #f87171; font-weight: 600; }
+
+.dxf-report { margin-top: 24px; }
+
+.dxf-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 20px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  border: 1.5px solid transparent;
+  background: linear-gradient(160deg, rgba(38, 30, 25, 0.8), rgba(22, 17, 14, 0.9)) padding-box,
+              linear-gradient(135deg, rgba(255, 214, 138, 0.7), rgba(142, 234, 255, 0.7)) border-box;
+  margin-bottom: 20px;
+}
+
+.dxf-head__title {
+  margin: 0 0 4px;
+  font-size: 21px;
+  color: #fff;
+  word-break: break-all;
+}
+.dxf-head__meta { margin: 0; font-size: 14px; color: var(--mut); }
+
+.dxf-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.dxf-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #f1e9db;
+}
+
+.dxf-ctrl select {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 214, 140, 0.55);
+  background: rgba(18, 14, 11, 0.95);
+  color: #fff;
+}
+
+.dxf-ctrl input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #8eeaff;
+  cursor: pointer;
+}
+
+.dxf-mini-btn {
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(142, 234, 255, 0.65);
+  background: rgba(24, 30, 34, 0.72);
+  color: #fff;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s ease, box-shadow .15s ease;
+}
+.dxf-mini-btn:hover {
+  background: rgba(142, 234, 255, 0.18);
+  box-shadow: 0 0 12px rgba(var(--ac-cy), 0.55);
+}
+
+.dxf-kpis {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 24px;
+}
+@media (max-width: 900px) {
+  .dxf-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.dxf-kpi {
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  background: linear-gradient(155deg, rgba(38, 30, 25, 0.8), rgba(20, 16, 13, 0.9)) padding-box,
+              linear-gradient(135deg, rgba(255, 214, 138, 0.55), rgba(142, 234, 255, 0.55)) border-box;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+.dxf-kpi.is-ok {
+  background: linear-gradient(155deg, rgba(22, 42, 34, 0.76), rgba(16, 26, 22, 0.9)) padding-box,
+              linear-gradient(135deg, rgba(52, 211, 153, 0.75), rgba(142, 234, 255, 0.55)) border-box;
+}
+.dxf-kpi.is-warn {
+  background: linear-gradient(155deg, rgba(52, 38, 18, 0.82), rgba(26, 19, 12, 0.92)) padding-box,
+              linear-gradient(135deg, rgba(251, 191, 36, 0.85), rgba(255, 168, 52, 0.65)) border-box;
+}
+.dxf-kpi.is-danger {
+  background: linear-gradient(155deg, rgba(58, 22, 22, 0.84), rgba(28, 14, 14, 0.92)) padding-box,
+              linear-gradient(135deg, rgba(248, 113, 113, 0.9), rgba(255, 102, 217, 0.65)) border-box;
+}
+
+.dxf-kpi__lbl {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mut);
+  font-weight: 600;
+}
+.dxf-kpi__val {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 6px 0 4px;
+  line-height: 1.25;
+}
+.dxf-kpi__sub {
+  font-size: 13.5px;
+  color: var(--mut);
+  line-height: 1.45;
+}
+
+.dxf-viewer {
+  border-radius: var(--radius);
+  padding: 16px 18px 18px;
+  margin: 0 0 28px;
+  border: 1.5px solid transparent;
+  background: linear-gradient(160deg, rgba(32, 25, 20, 0.84), rgba(18, 14, 11, 0.94)) padding-box,
+              linear-gradient(135deg, rgba(255, 214, 138, 0.65), rgba(142, 234, 255, 0.65)) border-box;
+}
+
+.dxf-viewer__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.dxf-viewer__btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.dxf-canvas {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #110e0b;
+  cursor: grab;
+  touch-action: none;
+}
+.dxf-canvas:active { cursor: grabbing; }
+
+.dxf-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 12px;
+  font-size: 13.5px;
+  color: var(--mut);
+}
+.dxf-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.dxf-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  flex: none;
+}
+
+.dxf-section { margin: 26px 0; }
+.dxf-section h3 { font-size: 20px; margin: 0 0 10px; color: #fff; }
+.dxf-muted { font-size: 14px; color: var(--mut); margin: 6px 0 12px; }
+
+.dxf-ok-box {
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(16, 44, 34, 0.55);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #d1fae5;
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.dxf-info-box {
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(24, 34, 46, 0.6);
+  border: 1px solid rgba(142, 234, 255, 0.45);
+  color: #e0f7ff;
+  font-size: 14.5px;
+  margin: 12px 0;
+}
+.dxf-info-box p { margin: 6px 0; color: var(--mut); }
+.dxf-info-box ul { margin: 8px 0 0; padding-left: 20px; }
+
+.dxf-tag {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f1e9db;
+}
+.dxf-tag--cut { background: rgba(142, 234, 255, 0.16); border-color: rgba(142, 234, 255, 0.55); color: #a8f1ff; }
+.dxf-tag--border { background: rgba(255, 208, 130, 0.16); border-color: rgba(255, 208, 130, 0.55); color: #ffd082; }
+.dxf-tag--aux { background: rgba(111, 168, 201, 0.16); border-color: rgba(111, 168, 201, 0.45); color: #bae6fd; }
+.dxf-tag--centerline { background: rgba(192, 132, 252, 0.16); border-color: rgba(192, 132, 252, 0.5); color: #e9d5ff; }
+.dxf-tag--annotation, .dxf-tag--reference { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.16); color: var(--mut); }
+.dxf-tag--warn { background: rgba(251, 191, 36, 0.18); border-color: rgba(251, 191, 36, 0.6); color: #fde68a; }
+.dxf-tag--danger { background: rgba(248, 113, 113, 0.2); border-color: rgba(248, 113, 113, 0.65); color: #fecaca; }
+
+.dxf-cta-box {
+  padding: 24px 26px;
+  margin: 30px 0 10px;
+  border-radius: var(--radius);
+  border: 1.5px solid transparent;
+  background: linear-gradient(150deg, rgba(52, 38, 24, 0.88), rgba(22, 17, 14, 0.94)) padding-box,
+              linear-gradient(125deg, #ffd68a, #8eeaff 55%, #ffd68a) border-box;
+  box-shadow: 0 0 22px rgba(var(--ac-au), 0.28), 0 0 40px rgba(var(--ac-cy), 0.18);
+}
+.dxf-cta-box h3 { margin: 0 0 8px; font-size: 21px; color: #fff; }
+.dxf-cta-box p { margin: 0 0 14px; color: #f1e9db; font-size: 16px; line-height: 1.65; }
+.dxf-cta-box__acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.dxf-cta-box__acts .btn { margin: 0; }
+
+@media (max-width: 600px) {
+  .dxf-dropzone { padding: 26px 16px; }
+  .dxf-head { padding: 16px; }
+  .dxf-kpis { grid-template-columns: 1fr; }
+  .dxf-cta-box { padding: 20px 16px; }
+}
 
 /* Trợ năng: Giảm chuyển động theo thiết lập người dùng */
 @media (prefers-reduced-motion: reduce) {
