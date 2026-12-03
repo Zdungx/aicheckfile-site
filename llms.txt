@@ -3,6 +3,7 @@
 
 - [Trang chủ](https://aicheckfile.noithatonehome.com/): DXF TO NC PLUS xuất NC hàng loạt, chống văng phôi, hãm tốc cuối vòng cắt. AI Check File kiểm tra file SketchUp trước khi ra máy CNC. Dùng thử 30 ngày.
 - [DXF TO NC PLUS](https://aicheckfile.noithatonehome.com/dxf-to-nc-plus/): DXF TO NC PLUS chuyển DXF từ ABF sang G-code NC hàng loạt cho Aspire: một layer cắt, cắt 2 lần chi tiết nhỏ, hãm tốc 50mm cuối vòng, né rãnh mộng. Dùng thử 30 ngày.
+- [Kiểm file DXF trên trình duyệt](https://aicheckfile.noithatonehome.com/kiem-file-dxf/): Kéo thả file DXF kiểm tra ngay trên trình duyệt: đơn vị, kích thước bao, số layer, nét hở, đường trùng và chi tiết nhỏ dưới 0,05 m².
 - [AI Check File (SketchUp)](https://aicheckfile.noithatonehome.com/ai-check-file-cnc/): Plugin AI Check File trên SketchUp kiểm tra liên kết âm dương, độ dày ván, hở nét, trùng nét trước khi file ra máy CNC. Dùng thử 30 ngày.
 - [Hướng dẫn ra file CNC](https://aicheckfile.noithatonehome.com/huong-dan/): Tổng hợp hướng dẫn ra file CNC gỗ công nghiệp: chống văng phôi, quy trình SketchUp ABF Aspire, một layer cắt, kiểm tra tiền trạm và xuất NC hàng loạt.
 - [Cắt đứt ngay chi tiết nhỏ](https://aicheckfile.noithatonehome.com/huong-dan/cat-dut-ngay-chi-tiet-nho/): Chế độ xếp tự động Cắt đứt ngay chi tiết nhỏ trong DXF TO NC PLUS: cắt đứt phôi nhỏ khi tấm ván còn nguyên để đỡ văng. Có video hướng dẫn thực tế và các bước.
