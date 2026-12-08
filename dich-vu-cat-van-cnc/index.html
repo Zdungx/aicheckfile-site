@@ -40,11 +40,11 @@
 
 
 <h1>Bảng giá dịch vụ cắt ván CNC và ra file tại Hà Nội (120.000 đ/tấm)</h1>
-<p class="meta">Cập nhật: 03/12/2026 · Xưởng Long Biên, Hà Nội · Gửi file qua <a href="https://zalo.me/0345313289" rel="noopener">Zalo 0345.313.289</a></p>
+<p class="meta">Cập nhật: 08/12/2026 · Xưởng Long Biên, Hà Nội · Gửi file qua <a href="https://zalo.me/0345313289" rel="noopener">Zalo 0345.313.289</a></p>
 
 <div class="note"><strong>Trả lời ngắn:</strong> Dịch vụ cắt ván CNC tại Hà Nội có mức giá <strong>120.000 đ/tấm (cắt CNC + ra file)</strong> — <strong>liên hệ để báo giá theo số tấm/khổ ván</strong> và hạng mục kèm theo (dán cạnh, vật liệu đặc biệt). Xưởng đặt tại <strong>SN 50 ngách 31/25, Đường Xuân Khôi, Long Biên, Hà Nội</strong>, nhận file <strong>SketchUp ABF</strong>, <strong>DXF</strong>, <strong>NC</strong> hoặc bản vẽ kỹ thuật; cắt gỗ công nghiệp dày 3–25 mm, cửa nhựa 40–50 mm và dán cạnh đầy đủ. Gửi file nhận báo giá qua <a href="https://zalo.me/0345313289" rel="noopener">Zalo 0345.313.289</a>.</div>
 
-<p><a class="btn" href="https://zalo.me/0345313289" rel="noopener" target="_blank">Gửi file qua Zalo 0345.313.289</a><a class="btn alt" href="/kiem-file-dxf/">Kiểm file DXF trước khi gửi</a><a class="btn alt" href="#bang-gia">Xem bảng giá chi tiết</a></p>
+<p><a class="btn" href="https://zalo.me/0345313289" rel="noopener" target="_blank">Gửi file qua Zalo 0345.313.289</a><a class="btn alt" href="#tinh-nham">Tính nhẩm theo số tấm</a><a class="btn alt" href="/kiem-file-dxf/">Kiểm file DXF trước khi gửi</a><a class="btn alt" href="#bang-gia">Xem bảng giá chi tiết</a></p>
 
 <h2 id="bang-gia">Bảng giá dịch vụ cắt ván CNC và ra file tại Hà Nội</h2>
 <p>Dưới đây là bảng giá dịch vụ gia công bằng chữ để các xưởng mộc, đơn vị thiết kế và đội thi công tiện dự toán trước khi gửi đơn:</p>
@@ -58,6 +58,41 @@
 </tbody>
 </table>
 <p><em>Lưu ý:</em> Mức <strong>120.000 đ/tấm (cắt CNC + ra file)</strong> áp dụng cho chi phí gia công (chưa gồm phôi ván). Tùy số lượng tấm ván, khổ ván, yêu cầu dán cạnh hoặc tách riêng khâu cắt/ra file, vui lòng nhắn <a href="https://zalo.me/0345313289" rel="noopener">Zalo 0345.313.289</a> để nhận báo giá theo đúng bản vẽ thực tế.</p>
+
+<section class="cnc-calc" id="tinh-nham" data-unit-price="120000" aria-labelledby="tinh-nham-title">
+  <div class="cnc-calc__head">
+    <h2 id="tinh-nham-title">Tính nhẩm chi phí cắt ván CNC theo số tấm</h2>
+    <p>Nhập số tấm ván dự kiến để ước tính nhanh theo đơn giá gia công <strong>120.000 đ/tấm (cắt CNC + ra file)</strong> trên khổ tiêu chuẩn 1220 × 2440 mm.</p>
+  </div>
+  <div class="cnc-calc__grid">
+    <div class="cnc-calc__input-col">
+      <label class="cnc-calc__label" for="calc-sheets">Số tấm ván dự kiến</label>
+      <div class="cnc-calc__stepper">
+        <button type="button" class="cnc-calc__step" id="calc-dec" aria-label="Giảm 1 tấm">−</button>
+        <input id="calc-sheets" class="cnc-calc__input" type="number" inputmode="numeric" min="1" max="9999" step="1" value="10" aria-describedby="calc-hint calc-note">
+        <button type="button" class="cnc-calc__step" id="calc-inc" aria-label="Tăng 1 tấm">+</button>
+      </div>
+      <div class="cnc-calc__presets" role="group" aria-label="Chọn nhanh số tấm">
+        <button type="button" class="cnc-calc__chip" data-calc-preset="5" aria-pressed="false">5 tấm</button>
+        <button type="button" class="cnc-calc__chip is-active" data-calc-preset="10" aria-pressed="true">10 tấm</button>
+        <button type="button" class="cnc-calc__chip" data-calc-preset="20" aria-pressed="false">20 tấm</button>
+        <button type="button" class="cnc-calc__chip" data-calc-preset="30" aria-pressed="false">30 tấm</button>
+        <button type="button" class="cnc-calc__chip" data-calc-preset="50" aria-pressed="false">50 tấm</button>
+      </div>
+      <p class="cnc-calc__hint" id="calc-hint" role="status" aria-live="polite"></p>
+    </div>
+    <div class="cnc-calc__result" aria-live="polite">
+      <span class="cnc-calc__res-lbl">Tạm tính gia công (chưa gồm phôi ván)</span>
+      <output class="cnc-calc__total" id="calc-total" for="calc-sheets">1.200.000 đ</output>
+      <p class="cnc-calc__formula" id="calc-formula">10 tấm × 120.000 đ/tấm (cắt CNC + ra file)</p>
+    </div>
+  </div>
+  <p class="cnc-calc__note" id="calc-note"><strong>Lưu ý:</strong> Mức trên chỉ là <strong>tạm tính, gửi file qua Zalo 0345.313.289 để báo chính xác</strong> theo số tấm, khổ ván, độ dày, yêu cầu dán cạnh hoặc tách riêng khâu cắt/ra file.</p>
+  <div class="cnc-calc__acts">
+    <a class="btn" href="https://zalo.me/0345313289" rel="noopener" target="_blank">Gửi file qua Zalo 0345.313.289</a>
+    <a class="btn alt" href="#de-lai-so" id="calc-to-lead">Để lại số, Dũng gọi lại</a>
+  </div>
+</section>
 
 <h2>Mô hình xưởng gia công vệ tinh cho xưởng nhỏ và đội thi công</h2>
 <p>Với các xưởng mộc quy mô nhỏ, đội thợ lắp đặt hoặc văn phòng thiết kế nội thất tại Hà Nội chưa đầu tư máy CNC nesting — hoặc đang kín lịch cắt vào cao điểm — gửi gia công tại xưởng Long Biên giúp rút gọn khâu chuẩn bị sản xuất mà không tăng chi phí cố định:</p>
@@ -207,6 +242,6 @@ else{btn.disabled=false;msg.className='lead-msg err';msg.textContent=r.msg||'Ch�
 })();
 </script>
 
-
+<script src="/assets/cat-van-calc.js" defer></script>
 </body>
 </html>
